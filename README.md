@@ -4,12 +4,13 @@
 ## what is it
 - A beautifully designed pcb ornament meant to be hung on the christmas tree
 - The pcb features the design of a tree with a night sky above
-  
 ## what does the circuit do
 - the circuit is a chasing circuit using a 555 timer and CN4017Be decade counter
-- 
+- it features a fading effect on each LED meaning rather than turning off immediately , it turns off gradually
 ## what does it have
-- it features a colourful silkscreen(jlcpcb specific)
+- it features a colourful silkscreen (jlcpcb specific)
+- it features a fading effect.
+  
 ## Bill of Materials
 all prices (except for the pcb at jlcpcb ) are from digikey.com
 | Item | Qty | Cost/item | Total cost |
@@ -27,6 +28,7 @@ all prices (except for the pcb at jlcpcb ) are from digikey.com
 **Estimated component total: $$19.35**
 
 Estimated shipping is $0.00 , may vary in supplier.
+
 Schematic:
 
 <img width="667" height="540" alt="Screenshot 2026-12-21 11 38 12" src="https://github.com/user-attachments/assets/5591abcd-2016-4fdb-b677-d2e8311567a2" />
