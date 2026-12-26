@@ -12,14 +12,18 @@
 - it features a colourful silkscreen(jlcpcb specific)
 ## Bill of Materials
 all prices (except for the pcb at jlcpcb ) are from digikey.com
-| Item | Qty | Supplier | Cost/item | Total cost | Link |
-|---------|--:|------------------------|------:|------:|--------|
-| dip-8 555 | 1 | SZHJW Technology Store| $0.59 | $0.59 | [AliExpress](https://www.aliexpress.com/item/1005010057794277.html) |
-| 151031VS06000(green LED, don't mind 3D view)| 10 | Dropshipping Daily Life Pro Store| $0.16 | $1.60 | [AliExpress](https://www.aliexpress.com/item/1005012157731141.html) |
-| 1N4007 | 10 |ALL MY Store| $0.30 | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005007084388623.html) |
-| 1K resistor | 12 |SZHJW Technology Store| $0.10 | $1.20 | [AliExpress](https://www.aliexpress.com/item/1005010175387094.html) |
-| pcb | 1 | JLCPCB | $9.20 | $9.20 | [PCBWay](https://www.pcbway.com/QuickOrderOnline.aspx) |
-| Keyboard caps | 1 |SZElectronic Store| $2.36 | $2.36 | [AliExpress](https://www.aliexpress.com/item/1005010720096151.html) |
+| Item | Qty | Cost/item | Total cost |
+|---------|--:|------:|------:|
+| dip-8 555 | 1 |  $0.59 | $0.59 |
+| 151031VS06000(green LED, don't mind 3D view)| 10 | $0.16 | $1.60 | 
+| 1N4007 | 10 | $0.30 | $3.00 |
+| 1K resistor | 12 | $0.10 | $1.20 |
+| pcb | 1 | $9.20 | $9.20 |
+| 47uF capacitor | 1 | $0.68 | $0.68 | 
+| 100 uF capacitor | 10 | $0.28 | $2.80 |
+| 1 uF capacitor | 1 |$0.28 | $0.28 |
+
+
 
 **Estimated component total: $26.22**
 
