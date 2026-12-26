@@ -18,14 +18,13 @@ all prices (except for the pcb at jlcpcb ) are from digikey.com
 | 151031VS06000(green LED, don't mind 3D view)| 10 | $0.16 | $1.60 | 
 | 1N4007 | 10 | $0.30 | $3.00 |
 | 1K resistor | 12 | $0.10 | $1.20 |
-| pcb | 1 | $9.20 | $9.20 |
+| pcb from jlcpcb | 1 | $9.20 | $9.20 |
 | 47uF capacitor | 1 | $0.68 | $0.68 | 
 | 100 uF capacitor | 10 | $0.28 | $2.80 |
 | 1 uF capacitor | 1 |$0.28 | $0.28 |
 
 
-
-**Estimated component total: $26.22**
+**Estimated component total: $$19.35**
 
 Estimated shipping is $0.00 , may vary in supplier.
 Schematic:
