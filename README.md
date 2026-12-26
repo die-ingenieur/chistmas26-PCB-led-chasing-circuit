@@ -14,7 +14,7 @@
 all prices (except for the pcb at jlcpcb ) are from digikey.com
 | Item | Qty | Supplier | Cost/item | Total cost | Link |
 |---------|--:|------------------------|------:|------:|--------|
-| NE555P | 1 | SZHJW Technology Store| $0.59 | $0.59 | [AliExpress](https://www.aliexpress.com/item/1005010057794277.html) |
+| dip-8 555 | 1 | SZHJW Technology Store| $0.59 | $0.59 | [AliExpress](https://www.aliexpress.com/item/1005010057794277.html) |
 | 151031VS06000(green LED, don't mind 3D view)| 10 | Dropshipping Daily Life Pro Store| $0.16 | $1.60 | [AliExpress](https://www.aliexpress.com/item/1005012157731141.html) |
 | 1N4007 | 10 |ALL MY Store| $0.30 | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005007084388623.html) |
 | 1K resistor | 12 |SZHJW Technology Store| $0.10 | $1.20 | [AliExpress](https://www.aliexpress.com/item/1005010175387094.html) |
