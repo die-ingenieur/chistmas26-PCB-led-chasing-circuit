@@ -2,14 +2,20 @@
 <img width="755" height="620" alt="image" src="https://github.com/user-attachments/assets/abec89d4-3215-4020-bc3d-4e955e4b5f7f" />
 
 ## what is it
-- A beautifully designed pcb ornament meant to be hung on the christmas tree
+- A beautifully designed electronic pcb ornament meant to be hung on the christmas tree
 - The pcb features the design of a tree with a night sky above
+
 ## what does the circuit do
-- the circuit is a chasing circuit using a 555 timer and CN4017Be decade counter
-- it features a fading effect on each LED meaning rather than turning off immediately , it turns off gradually
+- the circuit is a chasing circuit of 10 LEDs using a 555 timer and 4017 IC decade counter incorporating a fading effect to each LED.
+- It uses the 4017 IC to drive the LEDS.
+- it uses a capacitor to capture and discharges electrical energy slower to achieve a fading effect 
+  
 ## what does it have
 - it features a colourful silkscreen (jlcpcb specific)
-- it features a fading effect.
+- it features a fading effect 
+
+<img width="466" height="134" alt="image" src="https://github.com/user-attachments/assets/340e050f-6b1b-4638-b854-c2294e4c0f75" />
+
   
 ## Bill of Materials
 all prices (except for the pcb at jlcpcb ) are from digikey.com
